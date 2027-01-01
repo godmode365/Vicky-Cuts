@@ -5,6 +5,7 @@ on:
     branches: ['**']
     tags-ignore: ['**']
   pull_request:
+  workflow_dispatch:
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -26,6 +27,8 @@ jobs:
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v6
       - run: chmod +x gradlew
+      - name: Decode persistent debug keystore
+        run: base64 --decode vicky-cuts-debug.keystore > vicky-cuts-debug.keystore.bin
       - name: Assemble debug
         run: ./gradlew assembleDebug
       - name: Lint
@@ -35,7 +38,7 @@ jobs:
       - name: Upload debug APK
         uses: actions/upload-artifact@v7
         with:
-          name: app-debug-${{ github.sha }}
+          name: Vicky-Cuts-APK
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 14

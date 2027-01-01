@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="str_loop">Loop</string>
-    <string name="app_name">LibreCuts</string>
+    <string name="app_name">Vicky Cuts</string>
     <string name="trim">Trim</string>
     <string name="split">Split</string>
     <string name="export">Export</string>
@@ -92,7 +92,7 @@
     <string name="str_star_on_github">Star on GitHub</string>
     <string name="str_report_a_bug">Report a Bug</string>
     <string name="str_sponsor_project">Sponsor Project</string>
-    <string name="str_made_by_tharun_birla">Made by Tharun Birla</string>
+    <string name="str_made_by_tharun_birla">Based on LibreCuts by Tharun Birla, MIT License</string>
     <string name="str_fade_in">Fade In</string>
     <string name="str_0_0s">0.0s</string>
     <string name="str_fade_out">Fade Out</string>
