@@ -70,6 +70,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/str_community_amp_support"
+                android:visibility="gone"
                 android:textColor="@color/inactiveTool"
                 android:textSize="10sp"
                 android:layout_marginBottom="8dp"
@@ -78,6 +79,7 @@
             <!-- Link: Star on GitHub -->
             <LinearLayout
                 android:id="@+id/layoutStarGithub"
+                android:visibility="gone"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="12dp"
@@ -122,6 +124,7 @@
             <!-- Link: GitHub Sponsor -->
             <LinearLayout
                 android:id="@+id/layoutSponsorGithub"
+                android:visibility="gone"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="12dp"
@@ -166,6 +169,7 @@
             <!-- Link: Discord -->
             <LinearLayout
                 android:id="@+id/layoutDiscord"
+                android:visibility="gone"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="20dp"
@@ -210,6 +214,7 @@
             <!-- Troubleshooting section -->
             <LinearLayout
                 android:id="@+id/layoutTroubleshooting"
+                android:visibility="gone"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
