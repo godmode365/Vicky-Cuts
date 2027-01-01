@@ -243,20 +243,6 @@ class MainActivity : AppCompatActivity() {
             binding.tvAboutVersion.text = "v1.0-beta5"
         }
 
-        // Setup GitHub and Translation button listeners
-        binding.btnStarGithub.setBounceClickListener {
-            openUrl("https://github.com/tharunbirla/LibreCuts")
-        }
-        binding.btnTranslate.setBounceClickListener {
-            openUrl("https://hosted.weblate.org/engage/librecuts/")
-        }
-        binding.btnReportBug.setBounceClickListener {
-            openUrl("https://github.com/tharunbirla/LibreCuts/issues")
-        }
-        binding.btnSponsor.setBounceClickListener {
-            openUrl("https://github.com/sponsors/tharunbirla")
-        }
-
         // Onboarding / Welcome Dialog
         val isFirstLaunch = prefs.getBoolean("first_launch_v1", true)
         if (isFirstLaunch) {
